@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YARI RATION</string>
+    
+    <!-- Main Menu -->
+    <string name="new_ration">جیره‌نویسی جدید</string>
+    <string name="analyze_ration">آنالیز جیره موجود</string>
+    <string name="ingredients_bank">بانک مواد اولیه</string>
+    <string name="analysis_table">جدول آنالیز مواد</string>
+    <string name="ingredient_prices">قیمت مواد اولیه</string>
+    <string name="ration_history">سوابق جیره‌ها</string>
+    <string name="compare_rations">مقایسه جیره‌ها</string>
+    <string name="reports">گزارش‌ها</string>
+    <string name="settings">تنظیمات</string>
+    
+    <!-- Animal Types -->
+    <string name="cattle">گاو</string>
+    <string name="sheep">گوسفند</string>
+    <string name="goat">بز</string>
+    <string name="horse">اسب</string>
+    <string name="rabbit">خرگوش</string>
+    <string name="chicken">مرغ</string>
+    <string name="turkey">بوقلمون</string>
+    
+    <!-- Cattle Breeds -->
+    <string name="simmental">سمینتال</string>
+    <string name="holstein">هلشتاین</string>
+    
+    <!-- Production Stages -->
+    <string name="starter">استارتر</string>
+    <string name="fattening">پرواری</string>
+    <string name="dairy">شیری</string>
+    <string name="layer">تخم‌گذار</string>
+    <string name="broiler">گوشتی</string>
+    
+    <!-- Nutrient Names -->
+    <string name="dry_matter">ماده خشک (DM)</string>
+    <string name="crude_protein">پروتئین خام (CP)</string>
+    <string name="metabolizable_energy">انرژی قابل متابولیسم (ME)</string>
+    <string name="net_energy">انرژی خالص (NE)</string>
+    <string name="crude_fat">چربی خام</string>
+    <string name="crude_fiber">فیبر خام</string>
+    <string name="ndf">NDF</string>
+    <string name="adf">ADF</string>
+    <string name="ash">خاکستر</string>
+    <string name="calcium">کلسیم (Ca)</string>
+    <string name="phosphorus">فسفر (P)</string>
+    <string name="magnesium">منیزیم (Mg)</string>
+    <string name="sodium">سدیم (Na)</string>
+    <string name="potassium">پتاسیم (K)</string>
+    <string name="lysine">لیزین</string>
+    <string name="methionine">متیونین</string>
+    
+    <!-- Form Labels -->
+    <string name="breed">نژاد</string>
+    <string name="age">سن</string>
+    <string name="weight">وزن زنده</string>
+    <string name="milk_production">تولید شیر روزانه</string>
+    <string name="milk_fat">درصد چربی شیر</string>
+    <string name="milk_protein">درصد پروتئین شیر</string>
+    <string name="pregnancy_status">وضعیت آبستنی</string>
+    <string name="target_weight">وزن هدف</string>
+    <string name="daily_gain">افزایش وزن روزانه</string>
+    
+    <!-- Units -->
+    <string name="kg">کیلوگرم</string>
+    <string name="gram">گرم</string>
+    <string name="percent">درصد</string>
+    <string name="kcal">کیلوکالری</string>
+    <string name="mcal">مگاکالری</string>
+    <string name="toman">تومان</string>
+    
+    <!-- Buttons -->
+    <string name="calculate">محاسبه</string>
+    <string name="save">ذخیره</string>
+    <string name="cancel">انصراف</string>
+    <string name="add">افزودن</string>
+    <string name="edit">ویرایش</string>
+    <string name="delete">حذف</string>
+    <string name="export_pdf">خروجی PDF</string>
+    <string name="export_excel">خروجی Excel</string>
+    
+    <!-- Messages -->
+    <string name="deficiency">کمبود</string>
+    <string name="excess">مازاد</string>
+    <string name="normal">عادی</string>
+    <string name="warning">هشدار</string>
+    <string name="error">خطا</string>
+    
+    <!-- Cost Calculation -->
+    <string name="ingredient_name">نام ماده</string>
+    <string name="amount">مقدار مصرف</string>
+    <string name="percentage">درصد جیره</string>
+    <string name="price_per_kg">قیمت هر کیلو</string>
+    <string name="cost_share">هزینه سهم ماده</string>
+    <string name="total_cost_per_kg">قیمت تمام‌شده هر کیلوگرم</string>
+    <string name="total_cost_per_ton">قیمت تمام‌شده هر تن</string>
+    <string name="daily_feed_cost">هزینه خوراک روزانه</string>
+    <string name="monthly_feed_cost">هزینه خوراک ماهانه</string>
+</resources>
